@@ -183,6 +183,16 @@ entries:
     version: 0.1.0
   group-challenge:
   - apiVersion: v2
+    appVersion: 0.17.0
+    created: "2026-12-23T12:59:13.343174953Z"
+    description: Group challenge helm chart
+    digest: fdcac9780da1be556f23f43203e2fdd0807f9fdeca71bb3c446f33a4ce590b29
+    name: group-challenge
+    type: application
+    urls:
+    - https://github.com/subshell/helm-charts-lab/releases/download/group-challenge-2.1.5/group-challenge-2.1.5.tgz
+    version: 2.1.5
+  - apiVersion: v2
     appVersion: 0.16.0
     created: "2026-11-26T15:43:40.945900449Z"
     description: Group challenge helm chart
@@ -680,4 +690,4 @@ entries:
     urls:
     - https://github.com/subshell/helm-charts-lab/releases/download/subshell-technology-radar-1.0.0/subshell-technology-radar-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-26T15:43:40.946021947Z"
+generated: "2026-12-23T12:59:13.343288566Z"
